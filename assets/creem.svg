@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="54" viewBox="-7 -3 210 54" fill="#151617">
+  <title>Buy on Creem</title>
+  <rect x=".5" y=".5" width="195" height="47" rx="11" fill="#ffc19b" stroke="#da966d"/>
+  <!-- Source of the Creem mark: https://www.creem.io/new-branding/Logo/SVG/creem%20logo_black_full.svg -->
+  <g transform="translate(27 9.5) scale(.24)">
+    <path d="M21.1102 11C23.1187 11.0001 24.9669 12.0982 25.9281 13.8619L50.2059 58.4106C51.5699 60.9134 54.7048 61.8368 57.2077 60.473C59.7108 59.109 60.6342 55.9742 59.2701 53.4712L40.5466 19.113C38.554 15.4566 41.2004 11 45.3645 11H102.806C106.885 11 109.539 15.2933 107.715 18.9416L64.0579 106.254C62.0356 110.298 56.2654 110.298 54.2431 106.254L10.5863 18.9416C8.76212 15.2933 11.4156 11 15.4946 11H21.1102Z"/>
+  </g>
+  <text x="64" y="30" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Buy on Creem</text>
+</svg>
