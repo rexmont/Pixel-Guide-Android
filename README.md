@@ -21,7 +21,6 @@ Both editions include the same reader and map tools. You can save as many guides
 | --- | --- | --- |
 | Games in your library | One at a time | Unlimited |
 | Themes | OLED Black | All themes |
-| Ad blocking | No | On supported guide sites |
 | Updates | Public releases on GitHub | Early access to new releases |
 
 Every paid Patreon plan includes Supporter for as long as you subscribe. Plans start at $3 a month. The $6 and $9 plans also let you vote on proposed features.
