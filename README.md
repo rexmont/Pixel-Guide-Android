@@ -84,7 +84,7 @@ If you upgrade from v1.6 or switch back to Free, you keep your library. You can 
   <a href="https://l.creem.io/pixelguide"><img src="assets/creem.svg" alt="Buy on Creem for Pixel Guide 2.x only"></a>
 </p>
 
-New supporters can use two devices. Open Pixel Guide online on each device at least once every seven days to keep Supporter active. If you sign out, the app switches to Free mode.
+**You can use Supporter Edition on two devices at a time.** Open Pixel Guide online on each device at least once every seven days to keep Supporter active. If you sign out, the app switches to Free mode.
 
 ## More tools
 
